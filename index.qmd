@@ -5,21 +5,22 @@ about:
   template: broadside
   image: images/IMG_0798.JPG
   links:
-    - icon: substack
-      href: http://substack.com/@mintgreenbee
-    - icon: github
-      href: https://github.com/Gbettenburg
+    - icon: linkedin
+      href: https://www.linkedin.com/in/gracebettenburg/
 ---
 
-:::{#intro-heading}
-
-Welcome to my page! My name is Grace Bettenburg, and I am a junior at Macalester College in Saint Paul. I will be graduating in the spring of 2026 with a major in Archaeological Sciences and a minor in Statistics. Afterward, I will likely pursue a masters in Digital Archaeology. 
+::: {#intro-heading}
+Welcome to my page! My name is Grace Bettenburg, and I am a pursuing a Masters in Management (MiM) at the University of Chicago Booth. I graduated Summa Cum Laude from Macalester College in Saint Paul in May 2026 with a major in Archaeological Sciences and a minors in Statistics, GIS, and Geology. I am hoping to combine my passions and work in Auctions & Private Sales or Museum Management.
 
 ## Education
 
-Macalester College | St. Paul MN <br>
-B.A. in Archaeological Sciences | Sept 2022 - May 2026
+University of Chicago Booth \| Chicago, IL <br> Master's in Management \| Aug 2026 - May 2027
 
-
+Macalester College \| St. Paul MN <br> B.A. in Archaeological Sciences \| Sept 2022 - May 2026
 :::
 
+::: {#Recent-Updates}
+My final year at Macalester was filled with academic milestones! I completed two capstone projects combining my key interdisciplinary interests. In the fall, I applied various statistical machine learning algorithms to a Italian archaeobotanical dataset, comparing the prevalent crops in the Roman, Late Roman, and Medieval periods and their correlation with farming almanacs and literature from each time period. In the spring, I worked to make the hydrology toolset in ArcGIS Pro more accessible by creating a reference table for flow accumulation threshold values based on the qualities of the watershed that was being remotely sensed. These will be added to this site soon!\
+\
+Finally, I worked on two research projects that are in the process of being published. With [**Jane Holmstrom, Ph.D.**](https://www.linkedin.com/in/jane-holmstrom-ph-d-758b916b/), I conducted stable isotope analyses on tooth dentin collagen to explore childhood dietary patterns of individuals from Southern Gaul from the 2nd to 4th c. AD. With [**Xavier Haro Carrión.**](https://www.linkedin.com/in/xavier-haro-carri%C3%B3n-61023616/) , I created remotely sensed maps examining the changes in impervious surfaces in Pacoche wildlife refuge, Ecuador, over the last 30 years. Until these works are published, I will be keeping the figures and data I worked on private; however, I am happy to discuss my role in the projects in interviews!
+:::

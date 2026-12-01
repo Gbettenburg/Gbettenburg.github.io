@@ -1,0 +1,11 @@
+---
+title: "2021 Vactor Community Survey Dashboard"
+description: "An application created using the Esri Suite including web maps and Experience Builder to showcase the results of the 2021 Community Vactor Survey to the Environmental Services department of the Metropolitan Council. "
+image: homepage.jpeg
+image_alt: The homescreen ofthe 2021 Vactor Community Survey Dashboard
+categories:
+  - GIS
+  - Statistics
+---
+
+![The application created using Esri's dashboard application and ArcGIS Enterprise for the Metrpolitan Council's Environmental Services](Vactor.mp4){fig-align="center" width="100%"}

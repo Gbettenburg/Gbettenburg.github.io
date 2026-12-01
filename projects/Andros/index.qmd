@@ -1,0 +1,20 @@
+---
+title: "Water, Movement, and Maritime Connectivity at Zagora: A Spatial Analysis"
+description: "A GIS study of freshwater access and maritime connectivity at the Early Iron Age site of Zagora, Andros."
+image: Zagora_poster.png
+image_alt: The poster created for the Midwest Undergraduate Geography Symposium
+categories:
+  - GIS
+  - Archaeology
+lightbox: true
+---
+
+![The poster created for the Midwest Undergraduate Geography Symposium using QGIS, ArcGIS Pro, and Canva](Zagora_poster.png){fig-align="center" width="100%"}
+
+## About this project
+
+This project explores the Early Iron Age site of Zagora on Andros Island, focusing on its complex relationship to water, both freshwater access and maritime connectivity. Using GIS, a least-cost path was modeled to the nearest spring and river, revealing significantly more difficult access compared to nearby sites Hypsele and Palaiopolis. This spatial challenge is considered alongside scholarly theories on rainwater harvesting at Zagora.
+
+Recognizing that regional interaction in the Aegean was deeply tied to the sea, a network analysis was created using ceramic imports, mobile pottery circuits, and shared cultural traits (e.g., graters, Ionian script). These connections suggest that despite inland water limitations, Zagora remained integrated through maritime networks.
+
+A final viewshed analysis from the site's fortification and city structures evaluated visibility over land and sea, offering insights into piracy defense and strategic placement. Together, these spatial analyses reveal how water shaped not just survival, but connectivity, in the Early Iron Age Aegean.

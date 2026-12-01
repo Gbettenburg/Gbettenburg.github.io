@@ -1,0 +1,18 @@
+---
+title: "Minnehaha Creek 2025 Rivers Report"
+description: "A study conducted in 2025 using field measurements and geomorphic calculations to examine how water discharge, shear stress, and sediment transport operate in an engineered segment of Minnehaha Creek, the Minnehaha Wading Area."
+image: river.png
+image-alt: Minnehaha Creek's bankfull cross-section collected from the Minnehaha Wading Area on October 7, 2025, by the Fall 2025 Macalester College Geomorphology course.
+categories:
+  - Geology
+  - Statistics
+about:
+  template: broadside
+  image: river.png
+---
+
+This story map was created by Grace Bettenburg
+
+Check out the website here!
+
+<https://arcg.is/1C4Ty10>

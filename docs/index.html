@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.5.57">
+<meta name="generator" content="quarto-1.6.42">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -34,10 +34,10 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-html/popper.min.js"></script>
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-2f5df379a58b258e96c21c0638c20c03.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap.min.css" rel="stylesheet" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-a6051b4f61af2af34478cbf9a2336ebf.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -127,25 +127,27 @@ ul.task-list li input[type="checkbox"] {
 <div class="quarto-title-meta">
   </div>
 </header><div id="intro-heading">
-<p>Welcome to my page! My name is Grace Bettenburg, and I am a junior at Macalester College in Saint Paul. I will be graduating in the spring of 2026 with a major in Archaeological Sciences and a minor in Statistics. Afterward, I will likely pursue a masters in Digital Archaeology.</p>
+<p>Welcome to my page! My name is Grace Bettenburg, and I am a pursuing a Masters in Management (MiM) at the University of Chicago Booth. I graduated Summa Cum Laude from Macalester College in Saint Paul in May 2026 with a major in Archaeological Sciences and a minors in Statistics, GIS, and Geology. I am hoping to combine my passions and work in Auctions &amp; Private Sales or Museum Management.</p>
 <section id="education" class="level2">
 <h2 data-anchor-id="education">Education</h2>
+<p>University of Chicago Booth | Chicago, IL <br> Master’s in Management | Aug 2026 - May 2027</p>
 <p>Macalester College | St.&nbsp;Paul MN <br> B.A. in Archaeological Sciences | Sept 2022 - May 2026</p>
 </section>
 </div></div>
   </div>
   <div class="about-links">
-  <a href="http://substack.com/@mintgreenbee" class="about-link" rel="" target="">
-    <i class="bi bi-substack"></i>
-     <span class="about-link-text"></span>
-  </a>
-  <a href="https://github.com/Gbettenburg" class="about-link" rel="" target="">
-    <i class="bi bi-github"></i>
+  <a href="/www.linkedin.com/in/gracebettenburg" class="about-link" rel="" target="">
+    <i class="bi bi-linkedin"></i>
      <span class="about-link-text"></span>
   </a>
 </div>
 </div>
 
+<div id="Recent-Updates">
+<p>My final year at Macalester was filled with academic milestones! I completed two capstone projects combining my key interdisciplinary interests. In the fall, I applied various statistical machine learning algorithms to a Italian archaeobotanical dataset, comparing the prevalent crops in the Roman, Late Roman, and Medieval periods and their correlation with farming almanacs and literature from each time period. In the spring, I worked to make the hydrology toolset in ArcGIS Pro more accessible by creating a reference table for flow accumulation threshold values based on the qualities of the watershed that was being remotely sensed. These will be added to this site soon!<br>
+<br>
+Finally, I worked on two research projects that are in the process of being published. With <a href="https://www.linkedin.com/in/jane-holmstrom-ph-d-758b916b/"><strong>Jane Holmstrom, Ph.D.</strong></a>, I conducted stable isotope analyses on tooth dentin collagen to explore childhood dietary patterns of individuals from Southern Gaul from the 2nd to 4th c.&nbsp;AD. With <a href="https://www.linkedin.com/in/xavier-haro-carri%C3%B3n-61023616/"><strong>Xavier Haro Carrión.</strong></a> , I created remotely sensed maps examining the changes in impervious surfaces in Pacoche wildlife refuge, Ecuador, over the last 30 years. Until these works are published, I will be keeping the figures and data I worked on private; however, I am happy to discuss my role in the projects in interviews!</p>
+</div>
 
 
 
@@ -226,8 +228,6 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
   });
   clipboard.on('success', onCopySuccess);
   if (window.document.getElementById('quarto-embedded-source-code-modal')) {
-    // For code content inside modals, clipBoardJS needs to be initialized with a container option
-    // TODO: Check when it could be a function (https://github.com/zenorocha/clipboard.js/issues/860)
     const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
       text: getTextToCopy,
       container: window.document.getElementById('quarto-embedded-source-code-modal')
@@ -338,7 +338,6 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
       if (window.Quarto?.typesetMath) {
         window.Quarto.typesetMath(note);
       }
-      // TODO in 1.5, we should make sure this works without a callout special case
       if (note.classList.contains("callout")) {
         return note.outerHTML;
       } else {

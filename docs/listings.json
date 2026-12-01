@@ -2,13 +2,21 @@
   {
     "listing": "/projects.html",
     "items": [
-      "/projects/Sample_Project/index.html"
+      "/projects/Andros/index.html",
+      "/projects/Rivers_Project copy/index.html",
+      "/projects/Sample_Project/index.html",
+      "/projects/Rivers_Project/index.html",
+      "/projects/Productivity_Project/index.html",
+      "/projects/MHole_Project/index.html",
+      "/projects/Vactor_Project/index.html"
     ]
   },
   {
     "listing": "/essays.html",
     "items": [
-      "/essays/Sample_Essay/index.html"
+      "/essays/Tut_Essay copy/index.html",
+      "/essays/Sample_Essay/index.html",
+      "/essays/Tut_Essay/index.html"
     ]
   }
 ]

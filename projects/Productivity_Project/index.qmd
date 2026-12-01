@@ -1,0 +1,11 @@
+---
+title: "MetCouncil Project Tracking Dashboard"
+description: "An application used by the ES-GIS team to organize and visualize project requests from the other Environmental Service teams at the Metropolitan Council. Projects can be sorted by subject matter expert, deadline / expected start date, or project subject. It connects to a survey to update deadlines, project status, and priority. "
+image: homepage.jpeg
+image_alt: The homescreen of the project planning dashboard
+categories:
+  - GIS
+  - Statistics
+---
+
+![The application created using Esri's dashboard application and ArcGIS Enterprise for the Metropolitan Council's Environmental Services](PT.mp4){fig-align="center" width="100%"}

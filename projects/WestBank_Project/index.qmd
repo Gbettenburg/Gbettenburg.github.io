@@ -1,0 +1,19 @@
+---
+title: "The Changing Entertainment Economy of Cedar-Riverside"
+description: "Examining economic and cultural changes in the Cedar Riverside neighborhood / West Bank Cultural District from 2005-2025"
+image: westBank.jpeg
+image-alt: A map and line plot explring the theaters in the Cedar-Riverside neighborhood
+categories:
+  - GIS
+  - Statistics
+  - Economics
+about:
+  template: broadside
+  image: westBank.jpeg
+---
+
+This story map was created by May, Grace, Pablo, and Fitz 
+
+Check out the website here!
+
+<https://arcg.is/1S5r5b2>
