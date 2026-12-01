@@ -1,6 +1,6 @@
 ---
 title: Report on the Rescue Excavation at Syntagma Metro Station 
-description: This report explores a large-scale example of a rescue excavation at Syntagma Metro Station. It discusses the reasons for the rescue excavation, present the findings chronologically, note its topographical context, and reflect on the current rescue excavation exhibition to offer a fascinating insight into preserving Athens' ancient past. 
+description: This report explores a large-scale example of a rescue excavation at Syntagma Metro Station. It discusses the reasons for the rescue excavation, presents the findings chronologically, notes its topographical context, and reflects on the current rescue excavation exhibition. 
 author: Grace Bettenburg
 date: '2024-27-09'
 categories: 
